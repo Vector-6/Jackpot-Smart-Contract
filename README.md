@@ -24,5 +24,3 @@ Random Winner Selection: Once the draw is initiated, the contract generates a ra
 Prize Distribution: The jackpot prize pool is distributed to the selected winner, and a portion of the funds can be allocated to a funding pool for future draws or operational expenses.
 
 Withdrawal: Winners can claim their rewards directly through the contract with secure transaction handling.
-
-
